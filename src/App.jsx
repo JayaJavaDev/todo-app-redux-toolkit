@@ -3,7 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import axios from "axios";
 
 import Header from "./components/Header.jsx";
-import Main from "./components/main.jsx";
+import Main from "./components/Main.jsx"
 
 import {
     getTodos,
